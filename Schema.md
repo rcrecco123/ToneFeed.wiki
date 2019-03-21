@@ -11,7 +11,7 @@
 | `created_at` | datetime | null false |
 | `updated_at` | datetime | null false |
 
-* index `id`
+* index [`id`]
 
 ## tracks
 | column name | type | description |
