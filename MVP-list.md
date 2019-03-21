@@ -14,6 +14,7 @@ ToneFeed is a SoundCloud clone that lets users upload audio tracks that can be v
 * Users with accounts can upload and share tracks
 * User's tracks can be liked/commented on by other users with accounts
 * Tracks are displayed in feeds
+* Tracks have an interactive media player interface
 ## 4. Comments (2 days - 4/1/2019)
 * Users with accounts can comment on other User's tracks
 * Comments can be edited and deleted by the comment author
