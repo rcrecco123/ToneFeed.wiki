@@ -21,6 +21,8 @@
 | `created_at` | datetime | null: false |
 | `updated_at` | datetime | null: false |
 
+* `user_id` references `user`
+
 ## comments
 | column name | type | description |
 | --- | --- | --- |
@@ -31,6 +33,9 @@
 | `created_at` | datetime | null: false |
 | `updated_at` | datetime | null: false |
 
+* `author_id` references `users`
+* `track_id` references `tracks`
+
 ## likes
 | column name | type | description |
 | --- | --- | --- |
@@ -39,4 +44,5 @@
 | `created_at` | datetime | null: false |
 | `updated_at` | datetime | null: false |
 
-* index [`id, track_id`], unique: true
+* `track_id` references `tracks`
+* index `[id, track_id]`, unique: true
