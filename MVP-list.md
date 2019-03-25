@@ -1,7 +1,5 @@
 # MVP LIST
 
-ToneFeed is a SoundCloud clone that lets users upload audio tracks that can be viewed, liked, and commented on by other users.
-
 ## 1. Hosting on Heroku (3/26/2019)
 * Heroku
 ## 2. User Auth System (2 days - 3/28/2019)
