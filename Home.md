@@ -7,5 +7,5 @@ ToneFeed is a SoundCloud clone that lets users upload audio tracks that can be v
 * [MVP list](https://github.com/rcrecco123/ToneFeed1/wiki/MVP-List)
 * [Schema](https://github.com/rcrecco123/ToneFeed1/wiki/Schema)
 * [Sample State](https://github.com/rcrecco123/ToneFeed1/wiki/Sample-State)
-* [Frontend routes and components](https://github.com/rcrecco123/ToneFeed1/wiki/Front-End-routes-and-components)
+* [Frontend routes](https://github.com/rcrecco123/ToneFeed1/wiki/Frontend-routes)
 * [Backend routes](https://github.com/rcrecco123/ToneFeed1/wiki/Backend-Routes)
