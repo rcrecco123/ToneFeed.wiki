@@ -42,6 +42,7 @@ entities: {
       },
 
       2: {
+
        id: 2,
 
        username: "maria",
@@ -75,6 +76,7 @@ entities: {
    likes: {
 
        1: { 
+
        id: 1,
 
        user_id: 1
@@ -90,7 +92,9 @@ entities: {
       user_id: 2
 
       track_id: 2
+
      }
+
   },
 
   errors: {
