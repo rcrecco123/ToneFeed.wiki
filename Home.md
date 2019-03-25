@@ -1,5 +1,7 @@
 Welcome to the ToneFeed wiki!
 
+ToneFeed is a SoundCloud clone that lets users upload audio tracks that can be viewed, liked, and commented on by other users.
+
 # ToneFeed Design Docs
 
 * [MVP list](https://github.com/rcrecco123/ToneFeed1/wiki/MVP-List)
