@@ -13,6 +13,16 @@ entities: {
 
         authorId: 1,
 
+         }
+
+       2: {
+
+        id: 2,
+
+        title: "Track_2 by Ronald Crecco",
+
+        authorId: 1,
+
        }
 
     },
@@ -25,20 +35,61 @@ entities: {
 
         username: "brandon_heat",
 
-        track_ids: [1],
+        track_ids: [1, 2],
 
         comment_ids: [1],
 
       },
 
+      2: {
+       id: 2,
+
+       username: "maria",
+
+       track_ids: [],
+
+       comment_ids: [],
+
+      }
+
     }
+
+   comments: {
+
+      1: {
+
+        id: 1,
+
+        author_id: 1,
+
+        track_id: 1,
+
+        body: "yoooooo this is FIRE!!!!!!"
+
+       }
+   
+}
+
+   }
 
    likes: {
 
+       1: { 
+       id: 1,
+
+       user_id: 1
+       
        track_id: 1
 
-    }
+      },
 
+      2: {
+      id: 2,
+
+      user_id: 2
+
+      track_id: 2
+     }
   },
 
   errors: {
