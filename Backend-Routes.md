@@ -1,12 +1,29 @@
 # Backend Routes
 
+## HTML
+* `GET` - StaticPagesController#root
+
 ## users
-| column name | type | description |
-| --- | --- | --- |
-| `id` | integer | null: false |
-| `username` | string | null: false, unique |
-| `email` | string | null: false, unique |
-| `password_digest` | string | null: false |
-| `session_token` | string | null: false, unique |
-| `created_at` | datetime | null: false |
-| `updated_at` | datetime | null: false |
+* POST - /api/users - create
+* GET - /api/users/:id - show
+
+## session
+* POST - /api/session - create
+* DELETE - /api/session - destroy
+
+## tracks
+* POST - /api/tracks - create
+* GET - /api/tracks - index
+* GET - /api/tracks/:id - show
+* PATCH - /api/tracks/:id - edit
+* DELETE - /api/tracks/:id - destroy
+
+## comments
+* POST - /api/tracks/:id/comment - create
+* PATCH - /api/tracks/:id/comment - edit
+* DELETE - /api/tracks/:id/comment - destroy
+
+## likes
+* POST - /api/tracks/:id/like create
+* DELETE - /api/tracks/:id/like destroy
+
