@@ -11,7 +11,6 @@
 | `created_at` | datetime | null: false |
 | `updated_at` | datetime | null: false |
 
-* index [`id`]
 * has_many: tracks
 * has_many: comments through: tracks
 
@@ -19,6 +18,7 @@
 | column name | type | description |
 | --- | --- | --- |
 | `id` | integer | null: false |
+| `title` | string | null: false |
 | `user_id` | integer | null: false |
 | `created_at` | datetime | null: false |
 | `updated_at` | datetime | null: false |
@@ -37,16 +37,6 @@
 | `created_at` | datetime | null: false |
 | `updated_at` | datetime | null: false |
 
+* `add_index` `:comments`, `[:author_id, :id]`
 * has_one: author -`author_id` references `users`
 * has_one: track - `track_id` references `tracks`
-
-## likes
-| column name | type | description |
-| --- | --- | --- |
-| `id` | integer | null: false |
-| `track_id` | text | null: false |
-| `created_at` | datetime | null: false |
-| `updated_at` | datetime | null: false |
-
-* has_one: track - `track_id` references `tracks`
-* index `[id, track_id]`, unique: true
