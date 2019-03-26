@@ -25,7 +25,6 @@
 
 * `user_id` references `user`
 * has_many: comments
-* has_many: likes
 
 ## comments
 | column name | type | description |
