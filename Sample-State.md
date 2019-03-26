@@ -1,5 +1,5 @@
 # Sample State
-{
+```{
   
 entities: {
 
@@ -12,6 +12,8 @@ entities: {
         title: "Track_1 by Ronald Crecco",
 
         authorId: 1,
+    
+        comments: [1]
 
          }
 
@@ -22,6 +24,8 @@ entities: {
         title: "Track_2 by Ronald Crecco",
 
         authorId: 1,
+
+        comments: [2]
 
        }
 
@@ -36,8 +40,6 @@ entities: {
         username: "brandon_heat",
 
         track_ids: [1, 2],
-
-        comment_ids: [1],
 
       },
 
@@ -65,10 +67,39 @@ entities: {
 
         track_id: 1,
 
+        comments: [3]
+
         body: "yoooooo this is FIRE!!!!!!"
 
        }
-   
+
+      2: {
+
+        id: 2,
+
+        author_id: 2,
+
+        track_id: 1,
+
+        comments: []
+
+        body: "decent..."
+
+       }
+
+      3: {
+
+        id: 3,
+
+        author_id: 3,
+
+        track_id: 1,
+
+        comments: []
+
+        body: "right???"
+
+       }
 }
 
    },
@@ -81,7 +112,8 @@ entities: {
 
   },
    
+  ui: { currentTrackPlaying: "Pink Floyd - One of my Turns" }
 
   session: { currentUserId: 1 }
 
-}
+}```
